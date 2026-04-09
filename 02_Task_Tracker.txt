@@ -1,0 +1,6 @@
+TASK 1: IRIS TRACKING MODULE
+- Generate a Flutter Dart class `EyeTrackerService`.
+- Use MediaPipe Face Landmarker (Iris refinement: true).
+- Implement a One Euro Filter function to smooth (x, y) coordinates.
+- Output: A stream of smoothed Screen-Space coordinates.
+- Optimization: Use 'Lite' model configuration for mid-range Android devices.   

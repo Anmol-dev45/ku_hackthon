@@ -1,0 +1,7 @@
+TASK 2: ANDROID ACCESSIBILITY INJECTION
+- Generate `OculoAccessibilityService.kt`.
+- Functionality: 
+    1. Listen for 'SWIPE_REEL' and 'SELECT' intents.
+    2. Implement `dispatchGesture()` for a 500ms vertical swipe (Bottom to Top).
+    3. Implement `dispatchGesture()` for a Screen-Center Tap.
+- Provide the `accessibility_service_config.xml` with 'canPerformGestures="true"'.

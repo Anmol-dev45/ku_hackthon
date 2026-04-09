@@ -1,0 +1,25 @@
+name: oculoflow
+description: Eye-tracking accessibility app for paralyzed users. Controls native Android apps using iris tracking and blink-to-act interactions.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0+2        # Camera stream for MediaPipe input
+  permission_handler: ^11.0.0  # Runtime camera permissions
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

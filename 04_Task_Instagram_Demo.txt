@@ -1,0 +1,6 @@
+TASK 3: INSTAGRAM REEL LOGIC
+- Create a 'DemoManager' that maps Tracker data to Accessibility intents.
+- LOGIC: 
+    - If gaze in [Bottom 20% of Screen] + Long Blink (>300ms) -> Trigger SWIPE_REEL.
+    - If gaze in [Top 20% of Screen] + Long Blink -> Trigger GLOBAL_ACTION_BACK.
+- UI: Add a floating 'Rest Mode' toggle that stops all tracking when looked at for 1 second.

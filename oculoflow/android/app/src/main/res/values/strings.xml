@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OculoFlow</string>
+    <string name="accessibility_service_description">OculoFlow uses accessibility to perform swipes and taps on your behalf using eye tracking. This allows you to navigate apps like Instagram and YouTube hands-free.</string>
+</resources>

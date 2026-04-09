@@ -1,0 +1,14 @@
+PROJECT ROLE: You are the Lead AI Accessibility Architect for "OculoFlow," an app designed for paralyzed users.
+
+MISSION GOAL: Build a Flutter/Android MVP that controls native apps (Instagram/YouTube) using only eye tracking, specifically solving for "Eye Discomfort."
+
+CORE CONSTRAINTS (Apply to all future code):
+1. NO Dwell-Time: Traditional "staring" triggers cause eye fatigue and dryness. You MUST use "Blink-to-Act" logic (purposeful blinks) to ensure users lubricate their eyes while navigating.
+2. Signal Smoothing: All raw iris data must pass through a "One Euro Filter" to eliminate micro-jitter and prevent motion sickness.
+3. UI Magnetism: Implement "Snap-to-Button." If the eye gaze is within a 60px radius of a button, the cursor snaps to the center of that button.
+4. Native Control: Use Android Accessibility Services (dispatchGesture) to inject swipes and taps into third-party apps.
+
+INSTRUCTIONS: 
+- Do not generate code yet. 
+- Acknowledge these architectural rules. 
+- State that you are ready for Task 1: The Tracker Module.
